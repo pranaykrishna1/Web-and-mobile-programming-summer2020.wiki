@@ -18,6 +18,26 @@ Web ICP-1
 
 ![](https://github.com/pranaykrishna1/Web-and-mobile-programming-summer2020/blob/master/ICP1/Documents/readme.PNG)
 
+5.Fork any existing repository
+
+![](https://github.com/pranaykrishna1/Web-and-mobile-programming-summer2020/blob/master/ICP1/Documents/fork.PNG)
+
+6.Create a branch for your repo and make a pull request.
+![](https://github.com/pranaykrishna1/Web-and-mobile-programming-summer2020/blob/master/ICP1/Documents/Branch%20Creation.PNG)
+
+![](https://github.com/pranaykrishna1/Web-and-mobile-programming-summer2020/blob/master/ICP1/Documents/Branch%20Creation-1.PNG)
+
+![](https://github.com/pranaykrishna1/Web-and-mobile-programming-summer2020/blob/master/ICP1/Documents/Pull%20Request.PNG)
+
+7.Create an issue and describe your pull request.
+
+![](https://github.com/pranaykrishna1/Web-and-mobile-programming-summer2020/blob/master/ICP1/Documents/issue%20creation.PNG)
+
+![](https://github.com/pranaykrishna1/Web-and-mobile-programming-summer2020/blob/master/ICP1/Documents/Merge%20pull%20request.PNG)
+
+![](https://github.com/pranaykrishna1/Web-and-mobile-programming-summer2020/blob/master/ICP1/Documents/Merge%20successful.PNG)
+
+
 
 
 
