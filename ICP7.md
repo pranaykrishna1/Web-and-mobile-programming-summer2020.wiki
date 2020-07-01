@@ -6,6 +6,10 @@ book.js :
 
 ![](https://github.com/pranaykrishna1/Web-and-mobile-programming-summer2020/blob/master/ICP7/Documents/icp7code1.PNG)
 
+book-edit.component.ts : 
+
+![](https://github.com/pranaykrishna1/Web-and-mobile-programming-summer2020/blob/master/ICP7/Documents/icp7code3.PNG)
+
 book-edit.component.html : 
 
 ![](https://github.com/pranaykrishna1/Web-and-mobile-programming-summer2020/blob/master/ICP7/Documents/icp7code2.PNG)
